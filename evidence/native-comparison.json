@@ -1,0 +1,451 @@
+[
+  {
+    "case": "skew_a",
+    "0.30.12": {
+      "schema_version": 1,
+      "scope": "parent-local named cell references; unit scale, orthogonal transforms; properties not compared",
+      "dbu_meters": 1e-09,
+      "reference_records": 26,
+      "expanded_placements": 555,
+      "unique_placements": 505,
+      "extra_placements": 50,
+      "duplicate_coordinate_groups": 25,
+      "unique_placements_sha256": "0caa35163544f1140afe4186a3115bc8b15417cf1161d068d0ad5ca758baf007",
+      "duplicate_examples": [
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 2500,
+          "y_dbu": 2500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 2500,
+          "y_dbu": 40900,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 2500,
+          "y_dbu": 79300,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 2500,
+          "y_dbu": 117700,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 2500,
+          "y_dbu": 156100,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 40900,
+          "y_dbu": 2500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 40900,
+          "y_dbu": 40900,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 40900,
+          "y_dbu": 79300,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 40900,
+          "y_dbu": 117700,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 40900,
+          "y_dbu": 156100,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 79300,
+          "y_dbu": 2500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 79300,
+          "y_dbu": 40900,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 79300,
+          "y_dbu": 79300,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 79300,
+          "y_dbu": 117700,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 79300,
+          "y_dbu": 156100,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 117700,
+          "y_dbu": 2500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 117700,
+          "y_dbu": 40900,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 117700,
+          "y_dbu": 79300,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 117700,
+          "y_dbu": 117700,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 117700,
+          "y_dbu": 156100,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        }
+      ],
+      "examples_limit": 20
+    },
+    "0.30.13": {
+      "schema_version": 1,
+      "scope": "parent-local named cell references; unit scale, orthogonal transforms; properties not compared",
+      "dbu_meters": 1e-09,
+      "reference_records": 24,
+      "expanded_placements": 505,
+      "unique_placements": 505,
+      "extra_placements": 0,
+      "duplicate_coordinate_groups": 0,
+      "unique_placements_sha256": "0caa35163544f1140afe4186a3115bc8b15417cf1161d068d0ad5ca758baf007",
+      "duplicate_examples": [],
+      "examples_limit": 20
+    }
+  },
+  {
+    "case": "skew_b",
+    "0.30.12": {
+      "schema_version": 1,
+      "scope": "parent-local named cell references; unit scale, orthogonal transforms; properties not compared",
+      "dbu_meters": 1e-09,
+      "reference_records": 205,
+      "expanded_placements": 438,
+      "unique_placements": 366,
+      "extra_placements": 72,
+      "duplicate_coordinate_groups": 36,
+      "unique_placements_sha256": "ff9267238e115010bae44aa15f7b0950ba76315937baa462595f345f090fc8f5",
+      "duplicate_examples": [
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 2000,
+          "y_dbu": 2000,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 2000,
+          "y_dbu": 95500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 3500,
+          "y_dbu": 9000,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 3500,
+          "y_dbu": 102500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 5000,
+          "y_dbu": 16000,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 5000,
+          "y_dbu": 109500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 9000,
+          "y_dbu": 3500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 9000,
+          "y_dbu": 97000,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 10500,
+          "y_dbu": 10500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 10500,
+          "y_dbu": 104000,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 12000,
+          "y_dbu": 17500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 12000,
+          "y_dbu": 111000,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 16000,
+          "y_dbu": 5000,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 16000,
+          "y_dbu": 98500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 17500,
+          "y_dbu": 12000,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 17500,
+          "y_dbu": 105500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 19000,
+          "y_dbu": 19000,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 19000,
+          "y_dbu": 112500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 95500,
+          "y_dbu": 2000,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        },
+        {
+          "parent": "TEST",
+          "child": "FILL",
+          "x_dbu": 95500,
+          "y_dbu": 95500,
+          "rotation_degrees": 0,
+          "x_reflection": false,
+          "multiplicity": 3
+        }
+      ],
+      "examples_limit": 20
+    },
+    "0.30.13": {
+      "schema_version": 1,
+      "scope": "parent-local named cell references; unit scale, orthogonal transforms; properties not compared",
+      "dbu_meters": 1e-09,
+      "reference_records": 187,
+      "expanded_placements": 366,
+      "unique_placements": 366,
+      "extra_placements": 0,
+      "duplicate_coordinate_groups": 0,
+      "unique_placements_sha256": "ff9267238e115010bae44aa15f7b0950ba76315937baa462595f345f090fc8f5",
+      "duplicate_examples": [],
+      "examples_limit": 20
+    }
+  },
+  {
+    "case": "orthogonal",
+    "0.30.12": {
+      "schema_version": 1,
+      "scope": "parent-local named cell references; unit scale, orthogonal transforms; properties not compared",
+      "dbu_meters": 1e-09,
+      "reference_records": 1,
+      "expanded_placements": 460,
+      "unique_placements": 460,
+      "extra_placements": 0,
+      "duplicate_coordinate_groups": 0,
+      "unique_placements_sha256": "b1d600dbbdf8f33ef16368817b45c97abf6ab9243f6697da3c8d3a3a843c592b",
+      "duplicate_examples": [],
+      "examples_limit": 20
+    },
+    "0.30.13": {
+      "schema_version": 1,
+      "scope": "parent-local named cell references; unit scale, orthogonal transforms; properties not compared",
+      "dbu_meters": 1e-09,
+      "reference_records": 1,
+      "expanded_placements": 460,
+      "unique_placements": 460,
+      "extra_placements": 0,
+      "duplicate_coordinate_groups": 0,
+      "unique_placements_sha256": "b1d600dbbdf8f33ef16368817b45c97abf6ab9243f6697da3c8d3a3a843c592b",
+      "duplicate_examples": [],
+      "examples_limit": 20
+    }
+  }
+]

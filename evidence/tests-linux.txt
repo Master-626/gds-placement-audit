@@ -1,0 +1,27 @@
+test_absolute_flags (test_audit.Tests.test_absolute_flags) ... ok
+test_bad_file (test_audit.Tests.test_bad_file) ... ok
+test_budget (test_audit.Tests.test_budget) ... ok
+test_different_child (test_audit.Tests.test_different_child) ... ok
+test_different_mirror (test_audit.Tests.test_different_mirror) ... ok
+test_different_parent (test_audit.Tests.test_different_parent) ... ok
+test_different_rotation (test_audit.Tests.test_different_rotation) ... ok
+test_empty_refs (test_audit.Tests.test_empty_refs) ... ok
+test_key_digest_same (test_audit.Tests.test_key_digest_same) ... ok
+test_magnified (test_audit.Tests.test_magnified) ... ok
+test_missing_file (test_audit.Tests.test_missing_file) ... ok
+test_mixed_sref_aref (test_audit.Tests.test_mixed_sref_aref) ... ok
+test_negative (test_audit.Tests.test_negative) ... ok
+test_nonorthogonal (test_audit.Tests.test_nonorthogonal) ... ok
+test_overlapping_arrays (test_audit.Tests.test_overlapping_arrays) ... ok
+test_props_not_compared (test_audit.Tests.test_props_not_compared) ... ok
+test_rotated_array (test_audit.Tests.test_rotated_array) ... ok
+test_sref_duplicate (test_audit.Tests.test_sref_duplicate) ... ok
+test_trailing_padding (test_audit.Tests.test_trailing_padding) ... ok
+test_truncated (test_audit.Tests.test_truncated) ... ok
+test_unique (test_audit.Tests.test_unique) ... ok
+test_unresolved (test_audit.Tests.test_unresolved) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 8.442s
+
+OK

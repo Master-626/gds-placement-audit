@@ -1,0 +1,23 @@
+[
+  {
+    "case": "skew_a",
+    "old_merged_area_dbu2": 12625000000,
+    "new_merged_area_dbu2": 12625000000,
+    "xor_area_dbu2": 0,
+    "xor_empty": true
+  },
+  {
+    "case": "skew_b",
+    "old_merged_area_dbu2": 5856000000,
+    "new_merged_area_dbu2": 5856000000,
+    "xor_area_dbu2": 0,
+    "xor_empty": true
+  },
+  {
+    "case": "orthogonal",
+    "old_merged_area_dbu2": 7360000000,
+    "new_merged_area_dbu2": 7360000000,
+    "xor_area_dbu2": 0,
+    "xor_empty": true
+  }
+]
